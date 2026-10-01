@@ -19,7 +19,7 @@ mv ~/.cache/nvim ~/.cache/nvim.bak
 #### Clone the repository
 
 ```shell
-git clone https://github.com/axbuglak/ ~/.config/nvim
+git clone https://github.com/axbuglak/nvim-config ~/.config/nvim
 ```
 
 #### Start Neovim
